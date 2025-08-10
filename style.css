@@ -1,0 +1,104 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    transition: background 0.3s, color 0.3s;
+}
+.light-mode {
+    background: #f4f4f4;
+    color: #333;
+}
+.dark-mode {
+    background: #222;
+    color: #f4f4f4;
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+nav a {
+    text-decoration: none;
+    color: inherit;
+    font-weight: bold;
+}
+nav a:hover {
+    color: #0077ff;
+}
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2rem;
+    background: linear-gradient(to right, #d9d9d9 50%, #000 50%);
+    color: white;
+}
+.hero-text {
+    max-width: 50%;
+    color: #000;
+}
+.hero-image img {
+    max-width: 300px;
+    border-radius: 10px;
+}
+.subtitle {
+    font-size: 1.2rem;
+    color: gray;
+}
+.socials img {
+    width: 30px;
+    margin: 0 5px;
+}
+.card {
+    background: white;
+    margin: 2rem auto;
+    padding: 1.5rem;
+    max-width: 600px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+form input, form textarea, form button {
+    display: block;
+    width: 100%;
+    margin: 0.5rem 0;
+    padding: 0.7rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+form button {
+    background: #0077ff;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+form button:hover {
+    background: #005bb5;
+}
+#scroll-top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 0.5rem 1rem;
+    font-size: 1.5rem;
+    display: none;
+    background: #0077ff;
+    color: white;
+    border: none;
+    border-radius: 50%;
+}
+footer {
+    text-align: center;
+    padding: 1rem;
+    background: #111;
+    color: white;
+}
